@@ -1,0 +1,36 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "locations": "Lokasi",
+    "roastery": "Roastery",
+    "menu": "Menu",
+    "cta": "Hubungi Kami"
+  },
+  "locale": {
+    "id": "Indonesia",
+    "en": "English"
+  },
+  "outlet": {
+    "visitWebsite": "Lihat di Maps",
+    "contactOutlet": "Hubungi Outlet",
+    "reserve": "Reservasi",
+    "facilities": "Fasilitas",
+    "privateRoom": "Ruang Private",
+    "capacity": "Kapasitas",
+    "smartTv": "Smart TV",
+    "noAv": "Tanpa AV"
+  },
+  "menu": {
+    "orderViaWa": "Pesan via WhatsApp",
+    "selectOutlet": "Pilih Outlet",
+    "coffee": "Kopi",
+    "nonCoffee": "Non-Kopi",
+    "food": "Makanan",
+    "addons": "Tambahan"
+  },
+  "actions": {
+    "viewAll": "Lihat Semua",
+    "learnMore": "Selengkapnya",
+    "getInTouch": "Hubungi Kami"
+  }
+}

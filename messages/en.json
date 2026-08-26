@@ -1,0 +1,36 @@
+{
+  "nav": {
+    "home": "Home",
+    "locations": "Locations",
+    "roastery": "Roastery",
+    "menu": "Menu",
+    "cta": "Contact"
+  },
+  "locale": {
+    "id": "Indonesia",
+    "en": "English"
+  },
+  "outlet": {
+    "visitWebsite": "View on Maps",
+    "contactOutlet": "Contact Outlet",
+    "reserve": "Reserve",
+    "facilities": "Facilities",
+    "privateRoom": "Private Room",
+    "capacity": "Capacity",
+    "smartTv": "Smart TV",
+    "noAv": "No AV"
+  },
+  "menu": {
+    "orderViaWa": "Order via WhatsApp",
+    "selectOutlet": "Select Outlet",
+    "coffee": "Coffee",
+    "nonCoffee": "Non-Coffee",
+    "food": "Food",
+    "addons": "Add-ons"
+  },
+  "actions": {
+    "viewAll": "View All",
+    "learnMore": "Learn More",
+    "getInTouch": "Get in Touch"
+  }
+}
